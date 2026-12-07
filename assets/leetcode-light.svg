@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="220" viewBox="0 0 1000 220" role="img" aria-labelledby="title desc">
   <title id="title">LeetCode: 208 problems solved</title>
-  <desc id="desc">164 easy, 42 medium, 2 hard, user AIZEN001.</desc>
+  <desc id="desc">163 easy, 43 medium, 2 hard, user AIZEN001.</desc>
   <style>
     .sans { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
     .mono { font-family: Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace; }
@@ -24,11 +24,11 @@
   <circle cx="140" cy="110" r="70" fill="none" stroke="#eaeef2" stroke-width="12"/>
   <circle class="spin" cx="140" cy="110" r="88" fill="none" stroke="#d4a017" stroke-opacity=".35" stroke-width="1.5" stroke-dasharray="4 10"/>
   <circle cx="140" cy="110" r="70" fill="none" stroke="#00a38c" stroke-width="12" stroke-linecap="round"
-      stroke-dasharray="342.8 439.8" transform="rotate(-90.0 140 110)"
-      style="--len:342.8;animation:seg 1s ease-out 0.2s both"/>
+      stroke-dasharray="340.7 439.8" transform="rotate(-90.0 140 110)"
+      style="--len:340.7;animation:seg 1s ease-out 0.2s both"/>
     <circle cx="140" cy="110" r="70" fill="none" stroke="#d4a017" stroke-width="12" stroke-linecap="round"
-      stroke-dasharray="84.8 439.8" transform="rotate(193.8 140 110)"
-      style="--len:84.8;animation:seg 1s ease-out 0.7s both"/>
+      stroke-dasharray="86.9 439.8" transform="rotate(192.1 140 110)"
+      style="--len:86.9;animation:seg 1s ease-out 0.7s both"/>
     <circle cx="140" cy="110" r="70" fill="none" stroke="#d1242f" stroke-width="12" stroke-linecap="round"
       stroke-dasharray="0.2 439.8" transform="rotate(266.5 140 110)"
       style="--len:0.2;animation:seg 1s ease-out 1.2s both"/>
@@ -41,21 +41,21 @@
       <rect x="290" y="86" width="210" height="100" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
       <rect x="290" y="86" width="210" height="4" rx="2" fill="#00a38c"/>
       <text class="sans label" x="308" y="118" fill="#00a38c" font-weight="600">Easy</text>
-      <text class="sans count" x="308" y="164" fill="#1f2328" font-weight="700">164</text>
-      <text class="sans wide" x="482" y="164" font-size="13" fill="#59636e" text-anchor="end">/ 979 · 16.8%</text>
+      <text class="sans count" x="308" y="164" fill="#1f2328" font-weight="700">163</text>
+      <text class="sans wide" x="482" y="164" font-size="13" fill="#59636e" text-anchor="end">/ 979 · 16.6%</text>
     </g>
     <g class="tile" style="animation-delay:0.6s">
       <rect x="520" y="86" width="210" height="100" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
       <rect x="520" y="86" width="210" height="4" rx="2" fill="#d4a017"/>
       <text class="sans label" x="538" y="118" fill="#d4a017" font-weight="600">Medium</text>
-      <text class="sans count" x="538" y="164" fill="#1f2328" font-weight="700">42</text>
-      <text class="sans wide" x="712" y="164" font-size="13" fill="#59636e" text-anchor="end">/ 2154 · 1.9%</text>
+      <text class="sans count" x="538" y="164" fill="#1f2328" font-weight="700">43</text>
+      <text class="sans wide" x="712" y="164" font-size="13" fill="#59636e" text-anchor="end">/ 2160 · 2.0%</text>
     </g>
     <g class="tile" style="animation-delay:0.8s">
       <rect x="750" y="86" width="210" height="100" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
       <rect x="750" y="86" width="210" height="4" rx="2" fill="#d1242f"/>
       <text class="sans label" x="768" y="118" fill="#d1242f" font-weight="600">Hard</text>
       <text class="sans count" x="768" y="164" fill="#1f2328" font-weight="700">2</text>
-      <text class="sans wide" x="942" y="164" font-size="13" fill="#59636e" text-anchor="end">/ 995 · 0.2%</text>
+      <text class="sans wide" x="942" y="164" font-size="13" fill="#59636e" text-anchor="end">/ 998 · 0.2%</text>
     </g>
 </svg>

@@ -1,14 +1,14 @@
 {
   "solved": {
     "all": 208,
-    "easy": 164,
-    "medium": 42,
+    "easy": 163,
+    "medium": 43,
     "hard": 2
   },
   "total": {
-    "all": 4128,
+    "all": 4137,
     "easy": 979,
-    "medium": 2154,
-    "hard": 995
+    "medium": 2160,
+    "hard": 998
   }
 }
